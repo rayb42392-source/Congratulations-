@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Congratulations!</title>
+    <script>
+        window.onload = function() {
+            alert("🎉 Congratulations on getting your driving license! 🚗 So proud of you! ❤️");
+        };
+    </script>
+</head>
+<body style="display:flex;justify-content:center;align-items:center;height:100vh;font-family:Arial;background:#f5f5f5;">
+    <div style="text-align:center;">
+        <h1>🎉 Congratulations! 🎉</h1>
+        <p>On getting your driving license! 🚗</p>
+        <p>I'm so proud of you ❤️</p>
+    </div>
+</body>
+</html>
